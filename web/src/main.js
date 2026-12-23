@@ -60,7 +60,7 @@ import {
 // Register offline-first Service Worker for PWA installability
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => undefined);
+    navigator.serviceWorker.register('./sw.js').catch(() => undefined);
   });
 }
 
@@ -1129,7 +1129,7 @@ function render() {
     <div class="app-shell">
       <aside class="nav-rail" aria-label="Primary navigation">
         <div class="rail-brand">
-          <div class="brand-mark"><img src="/icon-192.png" alt="LendFlow icon" /></div>
+          <div class="brand-mark"><img src="./icon-192.png" alt="LendFlow icon" /></div>
           <div>
             <div class="brand-title" style="display:block;font-size:17px">LendFlow</div>
             <div style="font-size:11px;color:var(--text-secondary)">Loan Ledger</div>
@@ -1154,7 +1154,7 @@ function render() {
       <div class="main-column">
         <header class="topbar">
           <div class="topbar-brand">
-            <div class="brand-mark"><img src="/icon-192.png" alt="LendFlow icon" /></div>
+            <div class="brand-mark"><img src="./icon-192.png" alt="LendFlow icon" /></div>
             <span class="brand-title">LendFlow</span>
             <span class="brand-badge">${ui.syncStatus === 'synced' ? 'Cloud Synced' : 'PWA Offline Ready'}</span>
           </div>
